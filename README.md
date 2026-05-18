@@ -27,6 +27,8 @@
 <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red" />
 <img src="https://img.shields.io/badge/PortSwigger-FF6633?style=for-the-badge&logo=portswigger&logoColor=white" />
 <img src="https://img.shields.io/badge/Hackviser-000000?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/OverTheWire-000000?style=for-the-badge&logo=gnuprivacyguard&logoColor=00ff00" />
+
 
 ---
 
