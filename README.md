@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Kev
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=A+Security+Analyst;My+philosohy...;Build+Break+Secure)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=A+Security+Analyst;My+philosohy...;Build+Break+Secure!!!)](https://git.io/typing-svg)
 
 ## Cybersecurity Enthusiast | CTF Player | Ethical Hacker
 
