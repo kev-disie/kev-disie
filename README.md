@@ -46,7 +46,7 @@
 
 ## 🧰 Cybersecurity Arsenal
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF41&width=435&lines=Cybersecurity+Enthusiast;CTF+Player;Ethical+Hacker)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF41&width=435&lines=CTF+Player;Ethical+Hacker;Build+Break+Secure!!!)](https://git.io/typing-svg)
 
 <p align="left">
 
