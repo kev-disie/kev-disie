@@ -17,7 +17,7 @@
 
 - 🐧 Kali Linux 
 - 🛠️ Building writeups and labs
-- 📚 Learning through THM/HTB/PortSwigger
+- 📚 Learning through building breaking and securing systems 
 
 ---
 
