@@ -100,23 +100,19 @@
 <div align="center">
 
 <a href="https://www.linkedin.com/in/kelvin-disie-975235325/" target="_blank">
-  
-  ![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" style="margin: 0 10px;"/>
 </a>
-
 <a href="https://x.com/Kevtheedisie/" target="_blank">
-  
-</a>![X](https://img.shields.io/badge/Follow_on_X-000000?style=for-the-badge&logo=x&logoColor=white)
+  <img src="https://img.shields.io/badge/Follow_on_X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" style="margin: 0 10px;"/>
 </a>
-
 <a href="https://github.com/kev-disie" target="_blank">
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-<a href="https://medium.com/@YOUR_USERNAME" target="_blank">
-  
-![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)
-
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" style="margin: 0 10px;"/>
 </a>
+<a href="https://medium.com/@YOUR_USERNAME" target="_blank">
+  <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" style="margin: 0 10px;"/>
+</a>
+
 </div>
+
+
 
