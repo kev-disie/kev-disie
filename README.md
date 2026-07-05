@@ -100,24 +100,23 @@
 <div align="center">
 
 <a href="https://www.linkedin.com/in/kelvin-disie-975235325/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" />
+  
+  ![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
 </a>
 
 <a href="https://x.com/Kevtheedisie/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=twitter" />
+  
+</a>![X](https://img.shields.io/badge/Follow_on_X-000000?style=for-the-badge&logo=x&logoColor=white)
 </a>
 
 <a href="https://github.com/kev-disie" target="_blank">
-  <img src="https://skillicons.dev/icons?i=github" />
-</a>
 
-
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 <a href="https://medium.com/@YOUR_USERNAME" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/medium.svg"
-       width="48"
-       height="48"
-       style="background-color:white;padding:5px;border-radius:10px;" />
+  
+![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)
+
 </a>
 </div>
 
