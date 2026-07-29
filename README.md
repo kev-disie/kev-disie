@@ -102,7 +102,7 @@
 <a href="https://www.linkedin.com/in/kelvin-disie-975235325/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" style="margin: 0 10px;"/>
 </a>
-<a href="https://x.com/Kevtheedisie/" target="_blank">
+<a href="https://x.com/M4ST3RS" target="_blank">
   <img src="https://img.shields.io/badge/Follow_on_X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" style="margin: 0 10px;"/>
 </a>
 <a href="https://github.com/kev-disie" target="_blank">
