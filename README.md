@@ -5,7 +5,7 @@
 
 
 
-## Cybersecurity Enthusiast | CTF Player | Ethical Hacker
+## Security Researcher | Penetration Tester | CTF Player
 
 ---
 
