@@ -1,7 +1,7 @@
 ## 👋 Hey, I'm Kev
 
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=100&color=0096FF&width=1000&lines=A+Security+Analyst;My+Philosophy...;Don't+do+it+until+you+get+it+right...;Do+it+until+you+can't+get+it+wrong!!!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=100&color=0096FF&width=1000&lines=A+Security+Researcher;My+Philosophy...;Don't+do+it+until+you+get+it+right...;Do+it+until+you+can't+get+it+wrong!!!)](https://git.io/typing-svg)
 
 
 
