@@ -18,7 +18,7 @@
   - Privilege Escalation in windows and Linux systems
   - Malware Analysis and Reverse Engineering
 
-- 🐧 Kali Linux (I use arch btw :) )
+- 🐧 Kali Linux [ I use arch btw :) ]
 - 🛠️ Building writeups and labs
 - 📚 Learning through building breaking and securing systems 
 
